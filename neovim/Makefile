@@ -2,8 +2,7 @@ NEOVIM_VERSION=v0.9.4
 
 
 install:
-	cd ~/Downloads/neovim && \
-	mkdir $(NEOVIM_VERSION) && \
+	mkdir ~/Programs/neovim/$(NEOVIM_VERSION) && cd $_ && \
 	wget https://github.com/neovim/neovim/releases/download/$(NEOVIM_VERSION)/nvim-linux64.tar.gz && \
 	tar -xzvf nvim-linux64.tar.gz && \
 	chmod u+x nvim-linux64/bin/nvim && \
