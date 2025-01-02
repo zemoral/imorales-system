@@ -7,4 +7,4 @@ install:
 	tar -xzvf nvim-linux64.tar.gz && \
 	chmod u+x nvim-linux64/bin/nvim && \
 	sudo rm /usr/bin/nvim && \
-	sudo ln -s ~/Programs/neovim/$(NEOVIM_VERSION)/nvim-linux64/bin/nvim usr/bin/nvim
+	sudo ln -s ~/Programs/neovim/$(NEOVIM_VERSION)/nvim-linux64/bin/nvim /usr/bin/nvim
