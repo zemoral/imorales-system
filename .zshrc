@@ -13,12 +13,19 @@ zstyle ':vcs_info:git:*' formats ' %F{8}(%b)%f'
 export PROMPT='%F{cyan}%1~%f${vcs_info_msg_0_} %F{blue,bold}%f '
 export RPROMPT='%(?. .%F{red}%f)'
 
+# Program Settings
+# ---
+# - imo-bash
+export IMO_EDITOR=nvim
+
 # Language Settings
 # ---
 # - Golang
-export PATH=$PATH:~/Languages/golang/v1.20.0/go/bin
+export PATH=$PATH:~/Programs/golang/v1.23.4/go/bin
 # - Python
 export PATH=$PATH:~/.local/bin
+# - Rustlang
+export PATH=$PATH:~/.cargo/bin
 
 # Configuration Files
 # ---
