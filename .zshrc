@@ -41,7 +41,7 @@ alias aconfig="pushd ~/.config/alacritty && nvim alacritty.yml && popd"
 
 # Shortcuts
 # ---
-alias dev="cd ~/Development"
+alias dev='pushd ~/Development/$(ls ~/Development | fzf)'
 alias vim="nvim"
 
 alias i="imo-bash"
