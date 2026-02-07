@@ -1,4 +1,4 @@
-GOLANG_VERSION=1.23.4
+GOLANG_VERSION=1.25.6
 
 
 install:

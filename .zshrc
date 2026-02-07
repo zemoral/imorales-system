@@ -21,7 +21,7 @@ export IMO_EDITOR=nvim
 # Language Settings
 # ---
 # - Golang
-export PATH=$PATH:~/Programs/golang/v1.23.4/go/bin
+export PATH=$PATH:~/Programs/golang/v1.25.6/go/bin
 # - Python
 export PATH=$PATH:~/.local/bin
 # - Rustlang
