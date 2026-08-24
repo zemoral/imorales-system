@@ -17,6 +17,8 @@ export RPROMPT='%(?. .%F{red}%f)'
 # ---
 # - imo-bash
 export IMO_EDITOR=nvim
+# - Ollama
+export PATH=$PATH:~/Programs/ollama/v0.30.11/bin
 
 # Language Settings
 # ---
@@ -51,6 +53,8 @@ alias ls="exa"
 alias ll="exa -l"
 alias la="exa -la"
 alias cat="batcat"
+alias llm="ollama"
+alias ai="ollama run gemma4:12b"
 alias tree="exa --tree"
 
 # Automatically Configured
