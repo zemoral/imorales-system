@@ -1,0 +1,32 @@
+env:
+  TERM: xterm-256color
+
+window:
+  padding:
+    x: 20
+    y: 20
+  opacity: 0.975
+  decorations: none
+  startup_mode: Windowed
+
+scrolling:
+  history: 10000
+  multiplier: 4
+
+font:
+  size: 18
+  normal:
+    family: RecMonoIMorales Nerd Font Mono
+    style: Regular
+  bold:
+    family: RecMonoIMorales Nerd Font Mono
+    style: Bold
+  italic:
+    family: RecMonoIMorales Nerd Font Mono
+    style: Italic
+  bold_italic:
+    family: RecMonoIMorales Nerd Font Mono
+    style: Bold Italic
+
+colors:
+  transparent_background_colors: true
